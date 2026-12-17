@@ -14,9 +14,9 @@ function App() {
       <p class="text-white text-sm">buds. Every dish is made with the freshest ingredients and an extra dash of love.</p>
       </div>
       <div class="flex mt-4 justify-center">
-      <Dish name="Cheese Burger" image={burger}/>
-      <Dish name="Wrap Pizza" image={pizza}/>
-      <Dish name="Naga Subway" image={naga}/>
+      <Dish name="Cheese Burger" image={burger} description="Crispy chicken that with cheese,thousand spicy sauce, iceburg lesture, tomato, onion & pickles"/>
+      <Dish name="Wrap Pizza" image={pizza} description="A wrap pizza (or pizza wrap) is a quick, dough-free twist on pizza that uses a flatbread—like a flour tortilla"/>
+      <Dish name="Naga Subway" image={naga} description="Naga is a limited-edition hoverboard in Subway Surfers that debuted on July 18, 2019, "/>
       </div>
       </div>
     </div>
